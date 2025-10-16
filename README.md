@@ -1,7 +1,7 @@
 # BCalc
 A stunning TUI calculator written in pure bash and python.
 
-![Calculator Screenshot](https://via.placeholder.com/400x200/333/fff?text=Calculator+Screenshot)
+![Calculator Screenshot](https://raw.githubusercontent.com/emilyzugel/bcalc/refs/heads/master/bcalc-screeenshot.png)
 
 ## ✨ Features
 
